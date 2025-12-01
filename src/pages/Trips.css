@@ -1,0 +1,10 @@
+.trip-card-link {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+}
+
+
+.trip-card:hover {
+  transform: scale(1.02);
+}
